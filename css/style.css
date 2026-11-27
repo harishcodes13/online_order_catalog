@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #F5EBDD;
+    color: #4b2e20;
+    font-size: large;
+    font-family: Arial, sans-serif;
+    height: 100%;
+}
+body h1 {
+    text-align: left;
+    font-size: 2em;
+    margin-top: 20px;
+}
+body p {
+    text-align: justify;
+    line-height: 1.5;
+    margin: 10px 0;
+}  
+header {
+    background-color: #F5EBDD;
+    padding: 10px;
+    text-align: center;
+}
+main section {
+    padding: 20px;
+    margin: 20px;
+    background-color: #F5EBDD;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+main section:first-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    gap: 50px;
+    min-height: 400px;
+}
+main section:first-child h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #4b2e20;
+}
+main section:first-child p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #4b2e20;
+}
+main section:first-child img {
+    max-width: 500px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+main section:first-child div {
+    flex: 1;
+}
+img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+button {
+    background-color: #4b2e20;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+} 
+nav {
+    display: flex;
+    justify-content: space-between;
+    background-color: #F5EBDD;
+    padding: 15px 30px;
+    text-align: center;
+    gap: 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav a{
+    position: relative;
+    padding: 8px 0 ;
+    transition: all 0.3s ease                   ;
+}
+nav div:first-child {
+    display: flex;
+    justify-content: left;
+}
+nav a {
+    color: #4b2e20;
+    text-decoration: none;
+    margin: 0 10px;
+    text-align: right;
+}
+footer {
+    background-color: #4b2e20;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+
