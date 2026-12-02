@@ -9,9 +9,7 @@ html{
 body {
     background-color: #F5EBDD;
     color: #4b2e20;
-    font-size: large;
     font-family: Arial, sans-serif;
-    height: 100%;
 }
 body h1 {
     text-align: left;
@@ -75,6 +73,10 @@ button {
     cursor: pointer;
     border-radius: 15px;
     transition: all 0.3s ease;
+}
+button:hover {
+    background-color: #79543e;
+    transform: scale(1.05);
 } 
 nav {
     display: flex;
@@ -88,19 +90,12 @@ nav {
     z-index: 1000;
 }
 nav a{
+    color: #4b2e20;
     position: relative;
     padding: 8px 0 ;
-    transition: all 0.3s ease                   ;
-}
-nav div:first-child {
-    display: flex;
-    justify-content: left;
-}
-nav a {
-    color: #4b2e20;
-    text-decoration: none;
     margin: 0 10px;
-    text-align: right;
+    transition: all 0.3s ease;
+    text-decoration: none;
 }
 footer {
     background-color: #4b2e20;

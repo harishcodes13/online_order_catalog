@@ -1,0 +1,233 @@
+body{
+    background-color: #F5EBDD;
+    color: #4b2e20;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu {
+    padding: 40px;
+    text-align: center;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.menu h2 {
+    font-size: 36px;
+    margin-bottom: 35px;
+}
+
+.menu ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 30px;
+    list-style: none;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .menu ul {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .menu {
+        padding: 25px, 15px;
+    }
+    .menu ul {
+        grid-template-columns: 1fr;
+    }
+}
+.menu li {
+    background-color: #FFF8EF;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.menu li:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.menu li img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.menu li h3 {
+    margin: 15px 0;
+    color: #4b2e20;
+}
+
+.menu li p {
+    line-height: 1.6;
+}
+.menu li button {
+    background-color: #4b2e20;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: auto;
+}
+.menu li button:hover {
+    background-color: #6b4b3a;
+}
+.Add-to-cart {
+    background-color: #4b2e20;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    height: 100vh;
+    background-color: #FFF8EF;
+    padding: 25px;
+    z-index: 1000;
+    transition: 0.4s;
+}
+
+.cart-drawer.active {
+    right: 0;
+}
+#checkout-btn {
+    width: 100%;
+    padding: 14px;
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#checkout-btn:hover {
+    background-color: #4b3621;
+}
+
+#checkout-section {
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1)
+}
+#checkout-section h2 {
+    display:flex;
+    flex-direction: column;
+    gap: 12px;
+}
+#checkout-form select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#place-holder{
+    padding: 13px;
+    background-color: #6f4e37; 
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+#place-order:hover{
+    background-color: #4b3621;
+}  
+
+
+#order-confirmation {
+    display: none;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff8ef;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.success-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background-color: #d8edda;
+    color: #287a3d;
+    font-size: 40px;
+    line-height: 65px;
+}
+
+#order-confirmation h2 {
+    color: #6f4e37;
+    margin-bottom: 10px;
+}
+
+.success-message {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.order-details {
+    padding: 20px;
+    background-color: #f5e9dc;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.order-details h3 {
+    color: #6f4e37;
+    margin-bottom: 15px;
+}
+
+.order-details p {
+    margin: 10px 0;
+}
+
+#confirm-status {
+    color: #b7791f;
+    font-weight: bold;
+}
+
+#confirm-order-items {
+    margin: 20px 0;
+    padding: 12px 0;
+    border-top: 1px solid #d6c4b2;
+    border-bottom: 1px solid #d6c4b2;
+}
+
+#new-order-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#new-order-btn:hover {
+    background-color: #4b3621;
+}

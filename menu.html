@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>1
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee House - Menu</title>
+    <link rel="stylesheet" href="css/menu.css">
+    <script src="css/js/script.js" defer></script>
+</head>
+<body>
+    <section class="menu">
+        <h2>Our Menu</h2>
+        <button id="cart-toggle">
+            View Cart (<span id="cart-count">0</span>)
+        </button>    
+        <ul>
+            <li data-name="Espresso" data-price="3.50">
+                <img src="Espresso.jpg" alt="Espresso" width="200">
+
+                <h3>Espresso</h3>
+                <p>Rich and bold shot of concentrated coffee.</p>       
+                <p>Price: $3.50</p>
+
+                <button class="Add-to-cart">Add to cart</button>
+            </li>
+            <li data-name="Cappuccino" data-price="4.50">                 
+                <img src="Cappuccino.jpg" alt="Cappuccino" width="200">
+
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk and foam.</p>
+                <p>Price: $4.50</p>
+                <button class="Add-to-cart">Add to cart</button>
+            </li>   
+            <li data-name="Latte" data-price="5.00">
+                <img src="Latte.jpg" alt="Latte" width="200">
+
+                <h3>Latte</h3>  
+                <p>Espresso with lots of steamed milk.</p>
+                <p>Price: $5.00</p>
+                <button class="Add-to-cart">Add to cart</button>
+            </li>
+            <li data-name="Mocha" data-price="5.50">
+                <img src="Mocha.jpg" alt="Mocha" width="200">
+
+                <h3>Mocha</h3>
+                <p>Espresso with chocolate and steamed milk.</p>
+                <p>Price: $5.50</p>
+                <button class="Add-to-cart">Add to cart</button>
+            </li>
+            <li data-name="Macchiato" data-price="4.00">
+                <img src="Macchiato.jpg" alt="Macchiato" width="200">
+
+                <h3>Macchiato</h3>
+                <p>Espresso with a small amount of steamed milk.</p>
+                <p>Price: $4.00</p>
+                <button class="Add-to-cart">Add to cart</button>
+            </li>
+            <li data-name="Cold coffee" data-price="3.00">
+                <img src="cold coffee.jpg" alt="Cold Coffee" width="200">
+                <h3>Cold Coffee</h3>
+                <p>Slowly brewed coffee served over ice.</p>
+                <p>Price: $ 3.00</p>
+                <button class="Add-to-cart">Add to cart</button>
+            </li>
+        </ul>
+    </section>
+
+    <aside id="cart-drawer" class="cart-drawer">
+
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="close-cart">X</button>
+    </div>
+
+    <div id="cart-items">
+    </div>
+
+    <div class="cart-footer">
+        <h3>Total: $<span id="cart-total">0.00</span></h3>
+    </div>
+
+    <button type="button" id="checkout-btn">
+        Proceed to Checkout
+    </button>
+
+</aside>
+
+<section id="checkout-section">
+
+    <h2>Dine-In Checkout</h2>
+
+    <form id="checkout-form" novalidate>
+
+        <label for="customer-name">Customer Name</label>
+        <input 
+            type="text"
+            id="customer-name"
+            placeholder="Enter your name"
+            required
+        >
+        <label for="table-number">Select Table</label>
+
+        <select id="table-number" required>
+            <option value="">Choose your table</option>
+            <option value="Table 01">Table 01</option>
+            <option value="Table 02">Table 02</option>
+            <option value="Table 03">Table 03</option>
+            <option value="Table 04">Table 04</option>
+            <option value="Table 05">Table 05</option>
+            <option value="Table 06">Table 06</option>
+            <option value="Table 07">Table 07</option>
+            <option value="Table 08">Table 08</option>
+            <option value="Table 09">Table 09</option>
+            <option value="Table 10">Table 10</option>
+        </select>
+
+        <button type="submit" id="place-order">
+            place order
+        </button>
+    </form>
+
+</section>
+
+
+<section id="order-confirmation">
+
+    <div class="success-icon">✓</div>
+
+    <h2>Order Confirmed!</h2>
+
+    <p class="success-message">
+        Thank you for ordering at Coffee House.
+    </p>
+
+    <div class="order-details">
+
+        <h3>Order Details</h3>
+
+        <p>Order ID: <span id="confirm-order-id"></span></p>
+
+        <p>Customer: <span id="confirm-customer"></span></p>
+
+        <p>Table: <span id="confirm-table"></span></p>
+
+        <p>Status: <span id="confirm-status">Pending</span></p>
+
+        <div id="confirm-order-items"></div>
+
+        <h3>
+            Total Amount: $<span id="confirm-total"></span>
+        </h3>
+
+    </div>
+
+    <button id="new-order-btn">Place New Order</button>
+
+</section>
+
+</body>
+</html>
